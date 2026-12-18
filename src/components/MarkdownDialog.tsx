@@ -33,7 +33,7 @@ export function MarkdownDialog({ open, onOpenChange, onImport }: MarkdownDialogP
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-lg">
+      <DialogContent className="max-w-lg max-h-[calc(100dvh-2rem)] grid-rows-[auto_minmax(0,1fr)_auto_auto]">
         <DialogHeader>
           <DialogTitle>Paste from LLM</DialogTitle>
           <DialogDescription>
@@ -44,7 +44,7 @@ export function MarkdownDialog({ open, onOpenChange, onImport }: MarkdownDialogP
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder={'## Chores\n- Dishes\n- Laundry'}
-          className="min-h-[180px] font-mono text-sm"
+          className="min-h-[120px] max-h-full h-full overflow-y-auto resize-none [field-sizing:fixed] font-mono text-sm"
           autoFocus
         />
         <p className="text-sm text-muted-foreground" aria-live="polite">
